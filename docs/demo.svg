@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 396" role="img" aria-label="Private values are swapped for fakes before they are sent, and swapped back in the answer.">
+<style>
+  text { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #d7dce5 }
+  .title { font: 600 13px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b95a7 }
+  .real { fill: #ff9f7a } .fake { fill: #7ee2a8 }
+  .sent, .answer, .read { animation: 12s infinite both }
+  .sent { animation-name: sent } .answer { animation-name: answer } .read { animation-name: read }
+  @keyframes sent   { 0%, 12% { opacity: 0 } 18%, 96% { opacity: 1 } 100% { opacity: 0 } }
+  @keyframes answer { 0%, 34% { opacity: 0 } 40%, 96% { opacity: 1 } 100% { opacity: 0 } }
+  @keyframes read   { 0%, 52% { opacity: 0 } 58%, 96% { opacity: 1 } 100% { opacity: 0 } }
+  @media (prefers-reduced-motion: reduce) { .sent, .answer, .read { animation: none } }
+</style>
+<rect width="900" height="396" rx="14" fill="#0e1116"/>
+<rect x="20" y="52" width="400" height="190" rx="10" fill="#171b22" stroke="#2a313c"/>
+<rect x="480" y="52" width="400" height="190" rx="10" fill="#171b22" stroke="#2a313c"/>
+<text class="title" x="36" y="78">What you send, on your Mac</text>
+<text class="title" x="496" y="78">What Claude or Codex gets</text>
+<text x="36" y="112" xml:space="preserve">Why can <tspan class="real">Priya Nair</tspan> not log in?</text>
+<text x="36" y="158" xml:space="preserve">ADMIN_EMAIL=<tspan class="real">priya.nair@madeup-mail.in</tspan></text>
+<text x="36" y="181" xml:space="preserve">AADHAAR=<tspan class="real">9999 4105 7058</tspan></text>
+<text x="36" y="204" xml:space="preserve">DB_PASSWORD=<tspan class="real">Tr4il-mix92</tspan></text>
+<text x="36" y="227" xml:space="preserve">STRIPE_KEY=sk_live_<tspan class="real">9fKq2LmX7RtB4WcZ8HsD1NvP</tspan></text>
+<g class="sent">
+<text x="496" y="112" xml:space="preserve">Why can <tspan class="fake">Sovrarik Sovmovane</tspan> not log in?</text>
+<text x="496" y="158" xml:space="preserve">ADMIN_EMAIL=<tspan class="fake">userxb9qdn0l8k@bdmmggukms.in</tspan></text>
+<text x="496" y="181" xml:space="preserve">AADHAAR=<tspan class="fake">7903 3032 0151</tspan></text>
+<text x="496" y="204" xml:space="preserve">DB_PASSWORD=<tspan class="fake">Qf2oo-gnc13</tspan></text>
+<text x="496" y="227" xml:space="preserve">STRIPE_KEY=sk_live_<tspan class="fake">6qRx5ZcL3NqK0RaW7FsO3HeI</tspan></text>
+<path d="M430 147h34m-8-7l8 7l-8 7" fill="none" stroke="#7ee2a8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(20 15)"><rect width="88" height="26" rx="13" fill="#262626" stroke="#3a3a3a"/><rect x="6" y="6" width="24" height="14" rx="7" fill="#34c759"/><circle cx="23" cy="13" r="5" fill="#fff"/><text x="35" y="17" style="font: 600 11px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #eee">On</text></g>
+<text class="title" x="120" y="33">Parda is on</text>
+<rect x="20" y="262" width="860" height="114" rx="10" fill="#171b22" stroke="#2a313c"/>
+<g class="answer"><text class="title" x="36" y="288">The model answers</text>
+<text x="36" y="309" xml:space="preserve"><tspan class="fake">Sovrarik Sovmovane</tspan> has no account yet: <tspan class="fake">userxb9qdn0l8k@bdmmggukms.in</tspan> is missing from the users table.</text></g>
+<g class="read"><text class="title" x="36" y="339">What you read</text>
+<text x="36" y="360" xml:space="preserve"><tspan class="real">Priya Nair</tspan> has no account yet: <tspan class="real">priya.nair@madeup-mail.in</tspan> is missing from the users table.</text></g>
+</svg>
